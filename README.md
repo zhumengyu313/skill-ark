@@ -10,6 +10,24 @@
 
 ---
 
+## 界面预览
+
+### 1. AI Skills 科技蓝图泳道主页（用途与新电脑导入一眼明了）
+
+![AI Skills 技能矩阵主页](./docs/screenshots/01-skills-matrix.png)
+
+### 2. 在线密码保护导入 · `SKILL.md` 全文查阅 · 独立装机软件清单
+
+| `SKILL.md` 详情与单包命令 | 管理员密码鉴权在线导入新 Skill |
+| :---: | :---: |
+| ![Skill 详情与单条命令弹窗](./docs/screenshots/02-skill-detail.png) | ![密码保护导入新 Skill 弹窗](./docs/screenshots/03-import-modal.png) |
+
+### 3. 独立 Windows WinGet 开发环境装机清单
+
+![DevSetup 装机软件清单](./docs/screenshots/04-devsetup-packages.png)
+
+---
+
 ## 功能亮点
 
 - **自动扫描提取本机 AI Skills（`npm run extract`）**：
