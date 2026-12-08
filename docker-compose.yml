@@ -1,0 +1,14 @@
+services:
+  skill-ark:
+    build: .
+    container_name: skill-ark
+    restart: unless-stopped
+    ports:
+      - "8790:8790"
+    environment:
+      - SKILL_API_PORT=8790
+      - SKILL_WEB_ROOT=/app/dist
+      - IMPORT_ADMIN_PASSWORD=${IMPORT_ADMIN_PASSWORD:-change-me-now}
+    volumes:
+      - ./data/packages:/app/dist/packages
+      - ./data/api-data:/app/dist/api-data

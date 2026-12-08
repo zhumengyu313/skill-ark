@@ -1,0 +1,155 @@
+[
+  {
+    "Name": "Git",
+    "Category": "开发环境",
+    "Id": "Git.Git",
+    "Source": "winget",
+    "Url": "https://git-scm.com/",
+    "Note": "分布式版本控制工具，安装器自动配置 PATH",
+    "Selected": true
+  },
+  {
+    "Name": "nvm for Windows",
+    "Category": "开发环境",
+    "Id": "CoreyButler.NVMforWindows",
+    "Source": "winget",
+    "Url": "https://github.com/coreybutler/nvm-windows",
+    "Note": "Node 多版本管理器（与独立 Node.js LTS 二选一）",
+    "Selected": false
+  },
+  {
+    "Name": "Node.js LTS",
+    "Category": "开发环境",
+    "Id": "OpenJS.NodeJS.LTS",
+    "Source": "winget",
+    "Url": "https://nodejs.org/",
+    "Note": "Node.js 长期支持版，内置 npm",
+    "Selected": true
+  },
+  {
+    "Name": "Java JDK 21",
+    "Category": "开发环境",
+    "Id": "EclipseAdoptium.Temurin.21.JDK",
+    "Source": "winget",
+    "Url": "https://adoptium.net/",
+    "Note": "Eclipse Temurin 21 LTS 开源 JDK",
+    "Selected": false
+  },
+  {
+    "Name": "Python 3.13",
+    "Category": "开发环境",
+    "Id": "Python.Python.3.13",
+    "Source": "winget",
+    "Url": "https://www.python.org/",
+    "Note": "Python 3.13 运行时，含 pip",
+    "Selected": true
+  },
+  {
+    "Name": "Visual Studio Code",
+    "Category": "编辑器 / AI",
+    "Id": "Microsoft.VisualStudioCode",
+    "Source": "winget",
+    "Url": "https://code.visualstudio.com/",
+    "Note": "轻量跨平台主力代码编辑器",
+    "Selected": true
+  },
+  {
+    "Name": "IntelliJ IDEA Community",
+    "Category": "编辑器 / AI",
+    "Id": "JetBrains.IntelliJIDEA.Community",
+    "Source": "winget",
+    "Url": "https://www.jetbrains.com/idea/",
+    "Note": "JetBrains Java / Kotlin 开源社区版 IDE",
+    "Selected": false
+  },
+  {
+    "Name": "Codex Desktop",
+    "Category": "编辑器 / AI",
+    "Id": "9PLM9XGG6VKS",
+    "Source": "msstore",
+    "Url": "https://chatgpt.com/download/",
+    "Note": "OpenAI 官方桌面端（内置 Codex 能力）",
+    "Selected": true
+  },
+  {
+    "Name": "Antigravity IDE",
+    "Category": "编辑器 / AI",
+    "Id": "Google.AntigravityIDE",
+    "Source": "winget",
+    "Url": "https://antigravity.google/download",
+    "Note": "Google Agentic 独立编程 IDE",
+    "Selected": true
+  },
+  {
+    "Name": "CC Switch",
+    "Category": "编辑器 / AI",
+    "Id": "farion1231.CC-Switch",
+    "Source": "winget",
+    "Url": "https://github.com/farion1231/cc-switch",
+    "Note": "跨 AI 编程软件统一模型、MCP 与 Skill 管理器",
+    "Selected": true
+  },
+  {
+    "Name": "MySQL Server",
+    "Category": "数据库",
+    "Id": "Oracle.MySQL",
+    "Source": "winget",
+    "Url": "https://dev.mysql.com/downloads/mysql/",
+    "Note": "关系型数据库服务端（安装后需初始化端口与密码）",
+    "Selected": false
+  },
+  {
+    "Name": "DBeaver Community",
+    "Category": "数据库",
+    "Id": "dbeaver.dbeaver",
+    "Source": "winget",
+    "Url": "https://dbeaver.io/",
+    "Note": "开源跨平台通用数据库图形客户端",
+    "Selected": true
+  },
+  {
+    "Name": "Google Chrome",
+    "Category": "常用工具",
+    "Id": "Google.Chrome",
+    "Source": "winget",
+    "Url": "https://www.google.com/chrome/",
+    "Note": "前端开发与调试主力浏览器",
+    "Selected": true
+  },
+  {
+    "Name": "7-Zip",
+    "Category": "常用工具",
+    "Id": "7zip.7zip",
+    "Source": "winget",
+    "Url": "https://www.7-zip.org/",
+    "Note": "开源轻量高压缩率归档解压工具",
+    "Selected": true
+  },
+  {
+    "Name": "Snipaste",
+    "Category": "常用工具",
+    "Id": "liule.Snipaste",
+    "Source": "winget",
+    "Url": "https://www.snipaste.com/",
+    "Note": "开发对像素级截图与桌面贴图工具",
+    "Selected": false
+  },
+  {
+    "Name": "Sourcetree",
+    "Category": "常用工具",
+    "Id": "Atlassian.Sourcetree",
+    "Source": "winget",
+    "Url": "https://www.sourcetreeapp.com/",
+    "Note": "可视化 Git 分支与提交历史管理工具",
+    "Selected": false
+  },
+  {
+    "Name": "uTools",
+    "Category": "常用工具",
+    "Id": "Yuanli.uTools",
+    "Source": "winget",
+    "Url": "https://www.u-tools.cn/",
+    "Note": "呼出式效率插件工具箱",
+    "Selected": false
+  }
+]
